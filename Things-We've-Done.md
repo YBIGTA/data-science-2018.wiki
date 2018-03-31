@@ -1,4 +1,4 @@
-##Deep Learning for Computer Vision
+**Deep Learning for Computer Vision**
 <table>
   <tr>
     <th>Title</th>
@@ -18,8 +18,9 @@
     <td colspan="5">CNN을 활용하여, 문장의 라벨을 분류하는 모델이다. 기존에 공개되어 있는 word2vec을 사용하여도 좋은 결과를 보여주었으며, 해당 모델을 통해 word2vec을 update 시키는 경우, 그 효과가 극대화되었다. </td>
   </tr>
 </table>
+<br></br>
 
-##ISL 이론 - 2018 1월-2월
+**ISL 이론 - 2018 1월-2월**
 <table>
   <tr>
     <th>Title</th>
