@@ -1,3 +1,4 @@
+**Deep Learning for Computer Vision**
 <table>
   <tr>
     <th>Title</th>
