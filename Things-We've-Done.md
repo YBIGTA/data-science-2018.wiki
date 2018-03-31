@@ -7,13 +7,34 @@
     <th>Link</th>
   </tr>
   <tr>
-    <td>18/01/11</td>
-    <td>조현호</td>
-    <td>Convolutional neural networks for sentence classification (2014)</td>
-    <td><a href="https://github.com/YBIGTA/DeepNLP-Study/wiki/Convolutional-Neural-Networks-for-Sentence-Classification">review</a></td>
-
-
+    <td>18/01/13</td>
+    <td>김지중</td>
+    <td>Week1. Foundations of Convolutional Neural Networks</td>
+    <td><a href="https://jooong.github.io/dlcv/2018/01/15/Foundations-of-Convolutional-Neural-Networks/">Link</a></td>
   </tr>
+  <tr>
+    <td>18/01/20</td>
+    <td>박성남</td>
+    <td>Week2. Case Studies of Classical CNN Networks</td>
+    <td><a href="https://angrypark.github.io/Week-2/">Link</a></td>
+  </tr>
+  <tr>
+    <td>18/01/27</td>
+    <td>강병규</td>
+    <td>Week3. Object Detection</td>
+    <td><a href="https://kangbk0120.github.io/articles/2018-01/dlcv-week3">Link</a></td>
+  </tr>
+  <tr>
+    <td>18/02/03</td>
+    <td>김지중</td>
+    <td>Week4. Face Recognition and Neural Style Transfer</td>
+    <td><a href="https://jooong.github.io/ml/2018/02/02/Face-recognition/">FR</a>,<a href="https://jooong.github.io/ml/2018/02/02/Neural-style-transefer/">NST</a></td>
+  </tr>
+
+
+
+
+
 </table>
 <br></br>
 
