@@ -1,3 +1,6 @@
+<h1>2018 겨울방학 (1월 - 2월)</h1>
+
+<br></br>
 **Deep Learning for Computer Vision**
 <table>
   <tr>
@@ -45,7 +48,7 @@
 </table>
 <br></br>
 
-**ISL 이론 - 2018 1월-2월**
+**ISL 이론**
 <table>
   <tr>
     <th>Date</th>
@@ -86,13 +89,13 @@
   <tr>
     <td>18/02/10</td>
     <td>윤정수</td>
-    <td>CH06. Linear Model Selection and Regularization</td>
+    <td>CH06. Linear Model Selection and Regularization - Lasso in sklearn</td>
     <td><a href="https://jungsooyun.github.io/isl%20study/2018/02/07/Ch_6_Lasso_with_python.html">Link</a></td>
   </tr>
   <tr>
     <td>18/02/23</td>
     <td>정다빈</td>
-    <td>CH06. Linear Model Selection and Regularization</td>
+    <td>CH08. Tree Based Models</td>
     <td><a href="https://github.com/YBIGTA/data-science-2018/blob/master/ISL/2018-02-23-DecisionTree.pdf">Link</a></td>
   </tr>
   <tr>
@@ -101,4 +104,23 @@
     <td>CH09. Support Vector Machines</td>
     <td><a href="https://hyejukim-ybigta.github.io/ml/chapter9_korean.html">Link</a></td>
   </tr>
+</table>
+
+<br></br>
+
+**Deep Learning Basic**
+<table>
+  <tr>
+    <th>Date</th>
+    <th>Reviewer</th> 
+    <th>Contents</th>
+    <th>Link</th>
+  </tr>
+  <tr>
+    <td>18/01/20</td>
+    <td>김주원</td>
+    <td>Welcome to Deep Learning - Introduction</td>
+    <td><a href="https://github.com/YBIGTA/DLB/blob/master/Neural%20Networks%20and%20Deep%20Learning/1.%20Welcom%20to%20the%20Deep%20Learning.md">Link</a></td>
+  </tr>
+
 </table>
