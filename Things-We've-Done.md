@@ -1,4 +1,4 @@
-**Deep Learning for Computer Vision**
+##Deep Learning for Computer Vision
 <table>
   <tr>
     <th>Title</th>
@@ -19,7 +19,7 @@
   </tr>
 </table>
 
-**ISL 이론 - 2018 1월-2월**
+##ISL 이론 - 2018 1월-2월
 <table>
   <tr>
     <th>Title</th>
