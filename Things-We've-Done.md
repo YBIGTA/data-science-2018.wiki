@@ -30,31 +30,75 @@
     <td>Week4. Face Recognition and Neural Style Transfer</td>
     <td><a href="https://jooong.github.io/ml/2018/02/02/Face-recognition/">FR</a>,<a href="https://jooong.github.io/ml/2018/02/02/Neural-style-transefer/">NST</a></td>
   </tr>
-
-
-
-
-
+  <tr>
+    <td>18/02/10</td>
+    <td>박성남</td>
+    <td>U-net toy model with Keras</td>
+    <td><a href="https://github.com/YBIGTA/data-science-2018/blob/master/DLCV/2018-02-10-Keras-U-Net-starter.md">Link</a></td>
+  </tr>
+  <tr>
+    <td>18/02/23</td>
+    <td>강병규</td>
+    <td>Class Activation Map</td>
+    <td><a href="https://kangbk0120.github.io/articles/2018-02/cam">Link</a></td>
+  </tr>
 </table>
 <br></br>
 
 **ISL 이론 - 2018 1월-2월**
 <table>
   <tr>
-    <th>Title</th>
-    <th>Review</th> 
-    <th>Paper</th>
-    <th>Reviewer</th>
     <th>Date</th>
+    <th>Reviewer</th> 
+    <th>Contents</th>
+    <th>Link</th>
   </tr>
   <tr>
-    <td>Convolutional neural networks for sentence classification (2014)</td>
-    <td><a href="https://github.com/YBIGTA/DeepNLP-Study/wiki/Convolutional-Neural-Networks-for-Sentence-Classification">review</a></td>
-    <td><a href="https://arxiv.org/abs/1408.5882">paper</a></td>
-    <td>조현호</td>
-    <td>18/01/11</td>
+    <td>18/01/13</td>
+    <td>고동영</td>
+    <td>CH02. An Overview of Statistical Learning</td>
+    <td><a href="https://godongyoung.github.io/%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D/2018/01/12/ISL-An_Overview_of_Statistical_Learning_ch2.html">Link</a></td>
   </tr>
   <tr>
-    <td colspan="5">CNN을 활용하여, 문장의 라벨을 분류하는 모델이다. 기존에 공개되어 있는 word2vec을 사용하여도 좋은 결과를 보여주었으며, 해당 모델을 통해 word2vec을 update 시키는 경우, 그 효과가 극대화되었다. </td>
+    <td>18/01/20</td>
+    <td>박성남</td>
+    <td>CH03. Linear Regression</td>
+    <td><a href="https://angrypark.github.io/ISL-study/">Link</a></td>
+  </tr>
+  <tr>
+    <td>18/01/27</td>
+    <td>변종훈</td>
+    <td>CH04. Classification</td>
+    <td><a href="https://github.com/ybigtaJH/ISL_STUDY/blob/master/ISL_Chapter4.pdf">Link</a></td>
+  </tr>
+  <tr>
+    <td>18/01/27</td>
+    <td>고동영</td>
+    <td>CH05. Resampling method</td>
+    <td><a href="https://godongyoung.github.io/%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D/2018/01/26/%EB%B0%9C%EC%A0%9C%EC%9A%A9ch5-Resampling-method.html">Link</a></td>
+  </tr>
+  <tr>
+    <td>18/02/03</td>
+    <td>김철</td>
+    <td>CH06. Linear Model Selection and Regularization</td>
+    <td><a href="https://github.com/YBIGTA/data-science-2018/blob/master/ISL/%5B2018-02-03%5DChapter6.pdf">Link</a></td>
+  </tr>
+  <tr>
+    <td>18/02/10</td>
+    <td>윤정수</td>
+    <td>CH06. Linear Model Selection and Regularization</td>
+    <td><a href="https://jungsooyun.github.io/isl%20study/2018/02/07/Ch_6_Lasso_with_python.html">Link</a></td>
+  </tr>
+  <tr>
+    <td>18/02/23</td>
+    <td>정다빈</td>
+    <td>CH06. Linear Model Selection and Regularization</td>
+    <td><a href="https://github.com/YBIGTA/data-science-2018/blob/master/ISL/2018-02-23-DecisionTree.pdf">Link</a></td>
+  </tr>
+  <tr>
+    <td>18/03/02</td>
+    <td>김혜주</td>
+    <td>CH09. Support Vector Machines</td>
+    <td><a href="https://hyejukim-ybigta.github.io/ml/chapter9_korean.html">Link</a></td>
   </tr>
 </table>
